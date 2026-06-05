@@ -1,0 +1,19 @@
+name: coupon_backend
+description: Backend Dart pour CouponApp avec PostgreSQL
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  shelf: ^1.4.1
+  shelf_router: ^1.1.4
+  shelf_static: ^1.1.2
+  mime: ^1.0.5
+  postgres: ^3.5.11
+  dart_jsonwebtoken: ^2.7.1
+  crypto: ^3.0.3
+  dotenv: ^4.1.0
+  shelf_multipart: ^2.0.1
+
+dev_dependencies:
+  lints: ^3.0.0
